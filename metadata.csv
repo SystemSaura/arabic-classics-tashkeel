@@ -1,0 +1,16 @@
+file,title_ar,title_en,author_ar,author_en,author_died_ce,words,rehla_page,note
+texts/01-كليلة-ودمنة.txt,كليلة ودمنة,Kalila wa Dimna,ابن المقفع,Ibn al-Muqaffa,759,1943,https://rehla.online/books/كليلة-ودمنة-2,
+texts/02-ألف-ليلة-وليلة.txt,ألف ليلة وليلة,One Thousand and One Nights,مجهول,Anonymous,,1898,https://rehla.online/books/ألف-ليلة-وليلة,
+texts/03-الأجنحة-المتكسرة.txt,الأجنحة المتكسرة,The Broken Wings,جبران خليل جبران,Khalil Gibran,1931,1947,https://rehla.online/books/الأجنحة-المتكسرة,
+texts/04-رياض-الصالحين.txt,رياض الصالحين,Riyad al-Salihin,النووي,al-Nawawi,1277,1736,https://rehla.online/books/رياض-الصالحين,One word corrected from الأنس to الإنس.
+texts/05-حي-بن-يقظان.txt,حي بن يقظان,Hayy ibn Yaqzan,ابن طفيل,Ibn Tufayl,1185,1914,https://rehla.online/books/حي-بن-يقظان-3,One paragraph (starting وَصَفَهُ الطَّبِيعِيُّونَ) is missing its opening words in every copy we had; left as is.
+texts/06-قصص-الأنبياء.txt,قصص الأنبياء,Stories of the Prophets,ابن كثير,Ibn Kathir,1373,1883,https://rehla.online/books/قصص-الأنبياء-2,Quoted verses corrected to the Hafs mushaf.
+texts/07-صيد-الخاطر.txt,صيد الخاطر,Sayd al-Khatir,ابن الجوزي,Ibn al-Jawzi,1201,1949,https://rehla.online/books/صيد-الخاطر,One dropped word (شُغُلٌ) restored from the known text.
+texts/08-السيرة-النبوية.txt,السيرة النبوية,The Prophetic Biography,ابن هشام,Ibn Hisham,833,1885,https://rehla.online/books/السيرة-النبوية-لابن-هشام,
+texts/09-الأربعون-النووية.txt,الأربعون النووية,The Forty Hadith,النووي,al-Nawawi,1277,1723,https://rehla.online/books/الأربعون-النووية,A dropped phrase (وَمَشْرَبُهُ حَرَامٌ) restored from the known text.
+texts/10-كتاب-الأذكياء.txt,كتاب الأذكياء,The Book of the Clever,ابن الجوزي,Ibn al-Jawzi,1201,1854,https://rehla.online/books/كتاب-الأذكياء,The chapter list and one weakly sourced report were left out.
+texts/11-وحي-القلم.txt,وحي القلم,Wahy al-Qalam,مصطفى صادق الرافعي,Mustafa Sadiq al-Rafii,1937,2010,https://rehla.online/books/وحي-القلم-2,Two dropped words (لهاجرت، جواده) restored from the known text.
+texts/12-الداء-والدواء.txt,الداء والدواء,The Disease and the Cure,ابن قيم الجوزية,Ibn Qayyim al-Jawziyya,1350,1927,https://rehla.online/books/الجواب-الكافي-لمن-سأل-عن-الدواء-الشافي-الداء-والدواء,Two dropped words (يديه، فننظر) restored from the known text.
+texts/13-الشمائل-المحمدية.txt,الشمائل المحمدية,al-Shamail al-Muhammadiyya,الترمذي,al-Tirmidhi,892,1927,https://rehla.online/books/الشمائل-المحمدية-والخصائل-المصطفوية,A dropped question in one chain restored from the known text.
+texts/14-الفوائد.txt,الفوائد,al-Fawaid,ابن قيم الجوزية,Ibn Qayyim al-Jawziyya,1350,1871,https://rehla.online/books/الفوائد-4,One dropped title (محيي السنة) restored from the known text.
+texts/15-العقد-الفريد.txt,العقد الفريد,The Unique Necklace,ابن عبد ربه,Ibn Abd Rabbih,940,1875,https://rehla.online/books/العقد-الفريد,One dropped word (العسجدة) restored from the known text.
